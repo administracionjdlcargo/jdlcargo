@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JDL Cargo Honduras</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --rojo: #c4161c;
+      --negro: #111111;
+      --gris: #f2f2f2;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--negro), var(--rojo));
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      animation: fadeDown 1s ease;
+    }
+
+    header p {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      animation: fadeUp 1.2s ease;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2.2rem;
+      color: var(--rojo);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    .why {
+      background: var(--gris);
+      border-radius: 25px;
+      padding: 50px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .why ul li {
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+    }
+
+    .highlight {
+      background: var(--rojo);
+      color: white;
+      border-radius: 20px;
+      padding: 40px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: var(--negro);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.2rem; }
+      .why { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>JDL Cargo Honduras</h1>
+    <p>Tu aliado estratégico en logística y transporte internacional</p>
+  </header>
+
+  <section>
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Carga Marítima</h3>
+        <p>Soluciones eficientes y seguras para importación y exportación.</p>
+      </div>
+      <div class="card">
+        <h3>Carga Aérea</h3>
+        <p>Rapidez y control total para tus envíos urgentes.</p>
+      </div>
+      <div class="card">
+        <h3>Transporte Terrestre</h3>
+        <p>Cobertura nacional y regional con altos estándares.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="why">
+      <div>
+        <h2>¿Por qué elegir JDL Cargo?</h2>
+        <ul>
+          <li>✔ Amplia experiencia en logística internacional</li>
+          <li>✔ Atención personalizada</li>
+          <li>✔ Cumplimiento, seguridad y confianza</li>
+        </ul>
+      </div>
+      <div class="highlight">
+        Movemos tu carga con compromiso, transparencia y eficiencia en cada etapa del proceso.
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contacto</h2>
+    <div class="services">
+      <div class="card">
+        <h3>📍 Dirección</h3>
+        <p>Tegucigalpa, Honduras</p>
+      </div>
+      <div class="card">
+        <h3>📞 Teléfono / WhatsApp</h3>
+        <p>+504 0000-0000</p>
+      </div>
+      <div class="card">
+        <h3>✉️ Correo</h3>
+        <p>info@jdlcargo.com</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>JDL Cargo Honduras</strong><br />
+    © 2026 · Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
+
